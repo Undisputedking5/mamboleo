@@ -1,0 +1,87 @@
+/*body{*/
+/*    font-family: 'Montserrat', sans-serif;*/
+/*    color: black;*/
+    body {
+  background: linear-gradient(#0B3D91, #F4B400);
+  min-height: 100vh;
+  color: white;
+}
+
+.title{
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 50px;
+    color: black;
+
+}
+:root {
+      --school-green: #0B3D91;
+      --school-gold:  #b8860b;
+      --school-gold-dark: #8b6914;
+      --light-bg: #f8f9fa;
+    }
+.navbar-school {
+      background-color: var(--school-green);
+    }
+
+    .hero {
+      background: linear-gradient(rgba(11, 61, 145, 0.92), rgba(244, 180, 0, 0.88)),
+                  url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80') center/cover no-repeat;
+      color: black;
+      padding: 8rem 1rem;
+      text-align: center;
+    }
+
+    .motto {
+      font-size: 2.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-shadow: 2px 5px 8px rgba(0,0,0,0.9);
+    }
+
+    .card-school {
+      border: none;
+      border-radius: 12px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .card-header-school {
+      background-color: var(--school-green);
+      color: black;
+      font-weight: 600;
+      border-radius: 12px 12px 0 0;
+    }
+
+    .gold-accent {
+      color: var(--school-gold);
+      font-weight: 700;
+    }
+
+    .table-school thead {
+      background-color: var(--school-green);
+      color: black;
+    }
+
+    .table-school th, .table-school td {
+      vertical-align: middle;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(135deg, #111 0%, #1a1a1a 100%);
+      color: white;
+      padding: 3rem 0 1.5rem;
+      margin-top: 4rem;
+    }
+
+    .footer-gold {
+      color: var(--school-gold);
+      font-weight: 600;
+    }
+
+    .footer-border {
+      border-top: 4px solid var(--school-gold);
+      width: 120px;
+      margin: 0 auto 1.5rem;
+    }
